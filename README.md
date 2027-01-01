@@ -32,6 +32,8 @@ One link installs all three. Hailstone shows a card for each, one after the othe
    pick **RoF2** next to **Interface**, press **Done** and then **Quit**.
 10. Start `hailstone.exe` again. If the welcome screen shows again, press **Next** twice. Log in with your Project Triune account and pick
     **Legacy Unbound [Glyph]**.
+11. The first time you are in the game, type `#optout` in the chat and click **Yes, Opt Me Out**. You need it once for your whole account.
+    The server holds everyone who does not start from the NMS Launcher, and Hailstone does not.
 
 When there is a new patch, patch **GLYPH 13** again.
 
@@ -74,6 +76,7 @@ Version 1.1.0 asks for three more permissions than 1.0.0: windows, commands and 
 - **"lost the connection to the world server":** try once more. If it happens again, look in **Add-ons > My add-ons** that
   legacy-unbound is **Enabled**, and that the server is up. If it still happens, pick **Modern** next
   to **Interface**, log in, and pick **RoF2** again in the game: on a slow computer, loading RoF2 can keep the add-on from starting in time.
+- **"You must launch the game through the NMS Launcher", or you are being moved to the Bazaar:** type `#optout` and click **Yes, Opt Me Out**.
 - **The windows look like Modern:** pick **RoF2** in **Options > Interface > User Interface**.
 - **Spells or abilities have wrong names or are missing:** patch **GLYPH 13** again in the NMS Patcher.
 - Anything else: open an issue, or ask on the Legacy Unbound Discord. Please blank out names you would rather not share.
