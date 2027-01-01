@@ -3,29 +3,35 @@
 What you need to play on **Legacy Unbound** with [Hailstone](https://github.com/projecthailstone/hailstone-client):
 
 - **legacy-unbound** lets Hailstone log in to the server, and has windows for the server's guide, loot and quest rewards.
-- **nms**, made by Project Hailstone, answers the server's check at the login and brings the vault and the pet commands. The Hailstone from the NMS Patcher has its own plugin for this, and nms then steps aside.
+- **nms**, made by Project Hailstone, answers the server's check at the login and brings the vault and the pet commands.
 - **rof2-ui** gives Hailstone the look of the original RoF2 client, with the server's own pages in it, such as the Bonds and Journey tabs. You need it too.
 
 One link installs all three. Hailstone shows a card for each, one after the other, because it keeps scripts, plugins and interfaces apart.
 
 ## What you need
 
-- Windows 10 or 11 with a graphics card that has Vulkan 1.3
+- [Hailstone](https://github.com/projecthailstone/hailstone-client/releases/latest) 0.7.8-beta or newer, on Windows 10 or 11 with a graphics card that has Vulkan 1.3
 - A Project Triune account to log in with
 - Your own EverQuest RoF2 client folder. It is not here, and we cannot give you one.
-- The [NMS Patcher](https://nms.eq-emulator.com). It installs Hailstone, and everything the server uses that a plain RoF2 client lacks, such as spells,
-  models and zones.
+- The [NMS Patcher](https://nms.eq-emulator.com). It brings everything the server uses that a plain RoF2 client lacks, such as spells, models and zones.
 
 ## Install
 
 1. Put the newest NMS Patcher in your RoF2 folder and start it. Patch with the **LIVE** Project Triune patch.
 2. Click **GLYPH**, type **13**, and patch again with the **LIVE** Glyph patch.
-3. Switch to the **Hailstone** tab in the patcher. Press **Install**, then start it. If it asks for a server: address `eq-emulator.com`, port `5999`.
-4. In Hailstone, open **Add-ons** at the top, paste the address of this page into the link box and press **Look**.
-5. Press **Install** for legacy-unbound, and again on the card for nms.
-6. The last card is for rof2-ui. Press **Install** there too, even though the card says to install it only if you want it. Then turn it on: open **Settings**,
+3. Close the patcher. **Don't install Hailstone from its Hailstone tab for now:** that version is older than the one on GitHub.
+4. Download the **windows-x64** zip of [Hailstone](https://github.com/projecthailstone/hailstone-client/releases/latest), unzip it into its own folder
+   (not Program Files) and start `hailstone.exe`. If it closes right away, install
+   [Microsoft's Visual C++ runtime](https://aka.ms/vs/17/release/vc_redist.x64.exe) first.
+5. Pick the EverQuest folder you just patched and press **Continue**, then **Next**.
+6. Type in the server. Address: `eq-emulator.com`, port `5999`. Name: `Legacy Unbound`. Press **Next**, then **Skip setup**.
+   (If you already use Hailstone: pick **+ Add a server** in the server list instead.)
+7. Open **Add-ons** at the top, paste the address of this page into the link box and press **Look**.
+8. Press **Install** for legacy-unbound, and again on the card for nms.
+9. The last card is for rof2-ui. Press **Install** there too, even though the card says to install it only if you want it. Then turn it on: open **Settings**,
    pick **RoF2** next to **Interface**, press **Done** and then **Quit**.
-7. Start Hailstone from the patcher again. Log in with your Project Triune account and pick **Legacy Unbound [Glyph]**.
+10. Start `hailstone.exe` again. If the welcome screen shows again, press **Next** twice. Log in with your Project Triune account and pick
+    **Legacy Unbound [Glyph]**.
 
 When there is a new patch, patch **GLYPH 13** again.
 
@@ -51,8 +57,7 @@ the left: click one to read it. `/luguide` opens it too, so you can put it on a 
 ## Loot and rewards
 
 What your kills leave is offered in a loot window: keep, sell, bank, put in the vault, destroy or pass on, by hand or by your own
-rules for each item. `/myloot` opens it. The Hailstone from the NMS Patcher has a loot window of its own, the Project Triune Looter. It opens there instead;
-`/nmsloot` shows it. When a quest lets you choose a reward, a second window shows the choices.
+rules for each item. `/myloot` opens it. When a quest lets you choose a reward, a second window shows the choices.
 
 ## Permissions
 
