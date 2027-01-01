@@ -11,27 +11,30 @@ One link installs all three. Hailstone shows a card for each, one after the othe
 ## What you need
 
 - Hailstone 0.7.8-beta or newer, on Windows 10 or 11 with a graphics card that has Vulkan 1.3
-- About 3 GB of free space, and a Project Triune account to log in with
+- A Project Triune account to log in with
 - Your own EverQuest RoF2 client folder. It is not here, and we cannot give you one.
-- The [Legacy Unbound Patcher](https://github.com/LegacyUnbound/legacy-unbound-patcher). It brings everything the server uses that a plain RoF2 client
-  lacks, such as spells, models and zones, and keeps it up to date.
+- The [NMS launcher](https://nms.eq-emulator.com). It brings everything the server uses that a plain RoF2 client lacks, such as spells, models and zones.
 
 ## Install
 
-1. Download the **windows-x64** zip of [Hailstone](https://github.com/projecthailstone/hailstone-client/releases/latest), unzip it into its own folder
+1. Start the newest NMS launcher from your RoF2 folder and patch twice: first **Project Triune**, **LIVE**, then **GLYPH 13**, **LIVE**.
+2. Download the **windows-x64** zip of [Hailstone](https://github.com/projecthailstone/hailstone-client/releases/latest), unzip it into its own folder
    (not Program Files) and start `hailstone.exe`. If it closes right away, install
    [Microsoft's Visual C++ runtime](https://aka.ms/vs/17/release/vc_redist.x64.exe) first.
-2. Pick your EverQuest folder and press **Continue**, then **Next**.
-3. Type in the server. Address: `eq-emulator.com`, port `5999`. Name: `Legacy Unbound`. Press **Next**, then **Skip setup**.
+3. Pick the EverQuest folder you just patched and press **Continue**, then **Next**.
+4. Type in the server. Address: `eq-emulator.com`, port `5999`. Name: `Legacy Unbound`. Press **Next**, then **Skip setup**.
    (If you already use Hailstone: pick **+ Add a server** in the server list instead.)
-4. Open **Add-ons** at the top, paste the address of this page into the link box and press **Look**.
-5. Press **Install** for legacy-unbound, and again on the card for nms.
-6. The last card is for rof2-ui. Press **Install** there too, even though the card says to install it only if you want it. Then turn it on: open **Settings**
-   and pick **RoF2** next to **Interface**.
-7. Press **Quit**. Put the [patcher](https://github.com/LegacyUnbound/legacy-unbound-patcher) next to `hailstone.exe` and start it. The first time it downloads
-   up to 1.5 GB.
-8. Press **Play** in the patcher. If the welcome screen shows again, press **Next** twice. Log in with your Project Triune account and pick
+5. Open **Add-ons** at the top, paste the address of this page into the link box and press **Look**.
+6. Press **Install** for legacy-unbound, and again on the card for nms.
+7. The last card is for rof2-ui. Press **Install** there too, even though the card says to install it only if you want it. Then turn it on: open **Settings**,
+   pick **RoF2** next to **Interface**, press **Done** and then **Quit**.
+8. Start `hailstone.exe` again. If the welcome screen shows again, press **Next** twice. Log in with your Project Triune account and pick
    **Legacy Unbound [Glyph]**.
+
+When there is a new patch, patch **GLYPH 13** again in the launcher.
+
+Already using the [Legacy Unbound Patcher](https://github.com/LegacyUnbound/legacy-unbound-patcher)? Keep using it. It still works, and Hailstone uses its files
+ahead of the ones in your RoF2 folder.
 
 **The login waits for ten seconds before the character list comes up. That is normal.**
 
@@ -70,7 +73,7 @@ Version 1.1.0 asks for three more permissions than 1.0.0: windows, commands and 
   legacy-unbound is **Enabled**, and that the server is up. If it still happens, pick **Modern** next
   to **Interface**, log in, and pick **RoF2** again in the game: on a slow computer, loading RoF2 can keep the add-on from starting in time.
 - **The windows look like Modern:** pick **RoF2** in **Options > Interface > User Interface**.
-- **Spells or abilities have wrong names or are missing:** start the patcher.
+- **Spells or abilities have wrong names or are missing:** patch **GLYPH 13** again in the launcher, or start the Legacy Unbound Patcher if you use that.
 - Anything else: open an issue, or ask on the Legacy Unbound Discord. Please blank out names you would rather not share.
 
 ## Licence
